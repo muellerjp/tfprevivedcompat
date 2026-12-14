@@ -6,7 +6,7 @@ Complete research catalogue generated from the dependency graph, organised by **
 
 **How to read dependencies:** *Requires research* is the parent in the tree (must be completed first). *Requires building* lists the colony buildings (and levels) that must exist; `AND` means all are needed, `(X OR Y)` means either satisfies it, `L1+` means that many total levels of a non-unique building. Effective tier is the highest of: the material cost, the University level for that column, any prerequisite building's tier, the parent research's tier, and (for Nether items) the Nether Mine.
 
-**Totals:** 206 researches — 68 civilian, 57 combat, 77 technology, 4 unlockables.
+**Totals:** 207 researches — 68 civilian, 57 combat, 77 technology, 5 unlockables.
 
 ---
 
@@ -1096,7 +1096,7 @@ Industry and infrastructure: most building unlocks (Blacksmith, Smeltery, Stonem
 | **Hot!** | T1 | 64 tfc:powder/flux | Smeltery | Unlocks the Smeltery building |
 | **More Scrolls** | T2 | 64 paper/1 ancient tome/64 tfc:gem/lapis_lazuli | — | Enchanter learns scroll recipes (locate workers, summon guards) |
 | **Soft Shoes** | T1 | 16 wool/feather | — | Farmers no longer trample crops |
-| **Stone Cake** | T1 | 64 c:stone/smooth | Stonemason | Unlocks the Stonemason building |
+| **Stone Cake** | T1 | 64 c:stones/smooth | Stonemason L2–5 | Allows Stonemason upgrades beyond level 1 (level 1 is free) |
 | **Woodwork** | T1 | 64 tfc:wood/planks/<type> | Sawmill | Unlocks the Sawmill building |
 
 #### Biodegradable  — T1 (Copper/Pottery)
@@ -1138,11 +1138,11 @@ Industry and infrastructure: most building unlocks (Blacksmith, Smeltery, Stonem
 
 #### Stone Cake  — T1 (Copper/Pottery)
 
-- **Cost:** 64 c:stone/smooth
+- **Cost:** 64 c:stones/smooth
 - **Requires research:** none (top-level)
-- **Requires building:** Mine L1+
-- **Unlocks building:** Stonemason
-- **Effect:** Unlocks the Stonemason building
+- **Requires building:** Stonemason L1+
+- **Unlocks building:** Stonemason upgrades (levels 2–5)
+- **Effect:** Allows Stonemason upgrades beyond level 1. Level 1 needs no research; see Basic Stonemasonry under Unlockables.
 
 #### Woodwork  — T1 (Copper/Pottery)
 
@@ -1756,7 +1756,16 @@ The Sifter mesh chain: String -> Flint -> Iron -> Diamond meshes, each gated by 
 
 | Research | Tier | Cost | Unlocks | Effect |
 |---|---|---|---|---|
+| **Basic Stonemasonry** | T0 | (no material cost) | Stonemason L1 | Hidden, starts and completes on its own: Stonemason can be built to level 1 without research |
 | **String Mesh** | T2 | (no material cost) | — | Fletcher learns to make String Meshes for the Sifter |
+
+#### Basic Stonemasonry  — T0 (Stone Age)
+
+- **Cost:** (no material cost)
+- **Requires research:** none (top-level)
+- **Requires building:** Town Hall L1+
+- **Unlocks building:** Stonemason (level 1 only; levels 2–5 need Stone Cake)
+- **Effect:** Hidden research that starts and completes on its own (no University needed). It grants `blockhutstonemason` effect level 1, which allows a maximum hut level of 1.
 
 #### String Mesh  — T2 (Bronze)
 
