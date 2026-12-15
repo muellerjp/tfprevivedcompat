@@ -4,6 +4,11 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Bug Fixes
+- **balancing**: Stonemason level 1 no longer needs research, stone cake now gates levels 2-5
+
+## [0.1.22] - 2026-08-26
+
+### Bug Fixes
 - **balancing**: Rebalancing sickness healing, as a glod block per citizen to heal smallpox is to much, especially in early game
 
 ## [0.1.21] - 2026-08-20
