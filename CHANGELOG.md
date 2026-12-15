@@ -4,6 +4,11 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Bug Fixes
+- **recipes**: Stonemason hut uses tfc rock bricks instead of minecraft:stone_bricks
+
+## [0.1.23] - 2026-12-15
+
+### Bug Fixes
 - **balancing**: Stonemason level 1 no longer needs research, stone cake now gates levels 2-5
 
 ## [0.1.22] - 2026-08-26
