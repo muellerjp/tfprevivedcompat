@@ -5,6 +5,8 @@ All notable changes are documented here.
 
 ### Bug Fixes
 - **recipes**: Stonemason hut uses tfc rock bricks instead of minecraft:stone_bricks
+- **recipes**: Make enchanter, courier (iron) and beekeeper huts craftable with tfc
+- **tags**: Add tfc and afc stripped logs and woods to c:stripped_logs and c:stripped_woods
 
 ## [0.1.23] - 2026-12-15
 
