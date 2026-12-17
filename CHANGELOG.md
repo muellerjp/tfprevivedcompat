@@ -4,6 +4,11 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Bug Fixes
+- **recipes**: Builder's assistant hammers use wrought iron and cut diamonds
+
+## [0.1.24] - 2026-12-16
+
+### Bug Fixes
 - **recipes**: Stonemason hut uses tfc rock bricks instead of minecraft:stone_bricks
 - **recipes**: Make enchanter, courier (iron) and beekeeper huts craftable with tfc
 - **tags**: Add tfc and afc stripped logs and woods to c:stripped_logs and c:stripped_woods
