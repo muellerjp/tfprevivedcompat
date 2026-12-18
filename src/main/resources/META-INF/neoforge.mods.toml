@@ -186,3 +186,45 @@ type = "optional"
 versionRange = "*"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.tfprevived_compat]]
+modId = "ars_elemental"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfprevived_compat]]
+modId = "ars_nouveau"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfprevived_compat]]
+modId = "betterwithminecolonies"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfprevived_compat]]
+modId = "createaddition"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfprevived_compat]]
+modId = "farmersdelight"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfprevived_compat]]
+modId = "farmerstfc"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
