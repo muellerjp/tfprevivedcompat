@@ -1763,9 +1763,9 @@ The Sifter mesh chain: String -> Flint -> Iron -> Diamond meshes, each gated by 
 
 - **Cost:** (no material cost)
 - **Requires research:** none (top-level)
-- **Requires building:** Town Hall L1+
+- **Requires building:** none
 - **Unlocks building:** Stonemason (level 1 only; levels 2–5 need Stone Cake)
-- **Effect:** Hidden research that starts and completes on its own (no University needed). It grants `blockhutstonemason` effect level 1, which allows a maximum hut level of 1.
+- **Effect:** Hidden research that starts and completes on its own (no University needed). MineColonies checks it when any building finishes construction and when the colony loads. It grants `blockhutstonemason` effect level 1, which allows a maximum hut level of 1.
 
 #### String Mesh  — T2 (Bronze)
 
