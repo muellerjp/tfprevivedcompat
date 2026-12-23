@@ -4,6 +4,13 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Bug Fixes
+- **data**: Stop loading the mod's data a second time as an extra pack
+- **mod_config**: Load after every mod whose data we override
+- **recipes**: Repair 26 recipe overrides that failed to parse
+
+## [0.1.25] - 2026-12-17
+
+### Bug Fixes
 - **recipes**: Builder's assistant hammers use wrought iron and cut diamonds
 
 ## [0.1.24] - 2026-12-16
