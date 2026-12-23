@@ -4,6 +4,11 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Bug Fixes
+- **balancing**: Basic stonemasonry no longer waits for a level 1 town hall
+
+## [0.1.26] - 2026-12-23
+
+### Bug Fixes
 - **data**: Stop loading the mod's data a second time as an extra pack
 - **mod_config**: Load after every mod whose data we override
 - **recipes**: Repair 26 recipe overrides that failed to parse
