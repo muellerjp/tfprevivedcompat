@@ -7,10 +7,7 @@
   "category": "misc",
   "ingredients": [
     { "item": "minecraft:painting" },
-    [
-      { "item": "tfc:wood/workbench" },
-      { "item": "afc:wood/workbench" }
-    ]
+    { "tag": "tfc:workbenches" }
   ],
   "result": { "count": 1, "id": "create:crafting_blueprint" }
 }

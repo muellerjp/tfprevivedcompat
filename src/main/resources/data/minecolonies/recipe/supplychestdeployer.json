@@ -6,10 +6,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": [
-      { "tag": "minecraft:boats" },
-      { "item": "afc:wood/boat" }
-    ]
+    "B": { "tag": "minecraft:boats" }
   },
   "pattern": [
     "   ",

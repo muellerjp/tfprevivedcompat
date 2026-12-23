@@ -7,7 +7,7 @@
   "category": "building",
   "key": {
     "A": { "item": "create:andesite_alloy" },
-    "B": { "item": "tfc:wood/barrel" },
+    "B": { "tag": "tfc:barrels" },
     "D": { "tag": "c:dyes/gray" }
   },
   "pattern": ["D", "B", "A"],
