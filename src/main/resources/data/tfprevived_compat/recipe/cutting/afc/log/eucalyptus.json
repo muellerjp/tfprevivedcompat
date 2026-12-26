@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "afc"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "item": "afc:wood/log/ancient_eucalyptus"
+        },
+        {
+          "item": "afc:wood/log/ancient_rainbow_eucalyptus"
+        },
+        {
+          "item": "afc:wood/log/eucalyptus"
+        },
+        {
+          "item": "afc:wood/log/rainbow_eucalyptus"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "afc:wood/stripped_log/eucalyptus",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "farmersdelight:tree_bark",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "type": "farmersdelight:item_ability",
+    "action": "axe_dig"
+  },
+  "sound": {
+    "sound_id": "minecraft:item.axe.strip"
+  }
+}
