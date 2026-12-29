@@ -4,6 +4,11 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Bug Fixes
+- **recipes**: Allow afc logs and woods to be stripped on the cutting board
+
+## [0.1.27] - 2026-12-23
+
+### Bug Fixes
 - **balancing**: Basic stonemasonry no longer waits for a level 1 town hall
 
 ## [0.1.26] - 2026-12-23
